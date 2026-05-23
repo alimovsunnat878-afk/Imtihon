@@ -1,0 +1,97 @@
+
+.Xush-kelibsiz {
+    background-color: lightblue;
+    text-align: center;
+    border: 2px solid red;
+    border-radius: 30px;
+
+}
+
+.hayvonlar {
+    color: red;
+
+}
+
+.Bizning-hayvonlar {
+    color: green;
+}
+
+.Hayvonlar-haqida {
+    background-color: yellow;
+    color: green;
+    text-align: center;
+}
+
+.lions {
+    text-align: center;
+}
+
+.Video-text {
+    background-color: yellow;
+    color: green;
+    text-align: center;
+}
+
+.video {
+    text-align: center;
+    width: 1500px;
+    height: 800px;
+}
+
+.fikr {
+    color: green;
+}
+
+.form {
+    width: 1000px;
+    height: 50px;
+}
+
+.btn {
+    width: 250px;
+    height: 30px;
+    background-color: #5A9BD5;
+    color: aliceblue;
+}
+
+.jadval {
+    background-color: yellow;
+    color: green;
+    text-align: center;
+}
+
+.sevimli-hayvon {
+    color: green;
+}
+
+table,
+tbody,
+tr,
+td {
+    border: 3px solid aliceblue;
+    border-collapse: collapse;
+    color: aliceblue;
+    
+}
+table{
+    width: 900px;
+}
+.animal{
+    background-color: green;
+}
+.animals{
+    background-color: red;
+}
+.qiziqarli{
+    background-color: blue;
+    text-align: center;
+}
+.arslon{
+    background-color: black;
+    text-align: center;
+}
+.fil{
+    background-color: black;
+    text-align: center;
+}
+
